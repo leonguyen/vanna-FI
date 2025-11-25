@@ -1,0 +1,6 @@
+vanna
+fastapi
+uvicorn
+gunicorn
+anthropic
+python-dotenv
