@@ -1,6 +1,6 @@
 vanna
-fastapi
-uvicorn
+flask
 gunicorn
-anthropic
+openai
+psycopg2-binary
 python-dotenv
